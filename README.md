@@ -1,5 +1,7 @@
 # Bendit PDF
 
+**Web sitesi / Website:** https://benditpdf.netlify.app
+
 **TR** · Windows için ücretsiz ve çevrimdışı PDF düzenleyici. Bu depo yalnızca kurulum dosyalarının dağıtımı içindir.
 
 **EN** · A free, offline PDF editor for Windows. This repository is only used to distribute the installer.
